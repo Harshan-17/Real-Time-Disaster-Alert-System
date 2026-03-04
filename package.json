@@ -72,8 +72,13 @@
     "vite": "6.3.5"
   },
   "peerDependencies": {
+<<<<<<< HEAD
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
+=======
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+>>>>>>> 28cb4f3ee18dca560f88581e2640272af2cf2ac7
   },
   "peerDependenciesMeta": {
     "react": {
